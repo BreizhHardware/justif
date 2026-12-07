@@ -9,5 +9,5 @@ allowBuilds:
   prisma: true
   sharp: true
 overrides:
-  effect: "^3.22.1"
+  effect: "^4.0.0"
   fflate: "^0.7.5"
